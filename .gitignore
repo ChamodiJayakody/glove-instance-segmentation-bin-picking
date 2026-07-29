@@ -1,0 +1,8 @@
+*.pth
+*.pt
+__pycache__/
+*.ipynb_checkpoints/
+glove_coco_ready/
+glove_outputs/
+*.zip
+.DS_Store
